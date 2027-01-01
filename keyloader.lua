@@ -58,13 +58,14 @@ titleLabel.Parent = frame
 local permanentKeys = {
     ["reviewer0987654321"] = true,
     ["tester0987654321"] = true,
-    ["premium0987654321"] = true
+    ["premium0987654321"] = true,
+    ["admin1000"] = true
 }
 
 -- URLs
 local keyUrlFile = "https://raw.githubusercontent.com/xenowebo/loader/loader/current-key-url.txt"
 local getKeyUrl = "https://pastebin.com/7DRt1iRq"
-local loaderUrl = "https://raw.githubusercontent.com/xenowebo/loader/loader/loader.lua"
+local loaderUrl = "https://loadstring.net/raw/ramezz/xenowebo"
 
 local function trim(value)
     return value:match("^%s*(.-)%s*$")
